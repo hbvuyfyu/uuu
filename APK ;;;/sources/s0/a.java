@@ -1,0 +1,26 @@
+package S0;
+
+import android.graphics.Paint;
+import android.graphics.Path;
+import android.support.v4.view.ViewCompat;
+
+/* JADX INFO: loaded from: classes2.dex */
+public final class a {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public final int f811a;
+
+    public a() {
+        new Path();
+        Paint paint = new Paint();
+        Paint paint2 = new Paint();
+        this.f811a = D.a.d(ViewCompat.MEASURED_STATE_MASK, 68);
+        D.a.d(ViewCompat.MEASURED_STATE_MASK, 20);
+        D.a.d(ViewCompat.MEASURED_STATE_MASK, 0);
+        paint2.setColor(this.f811a);
+        paint.setColor(0);
+        Paint paint3 = new Paint(4);
+        paint3.setStyle(Paint.Style.FILL);
+        new Paint(paint3);
+    }
+}
